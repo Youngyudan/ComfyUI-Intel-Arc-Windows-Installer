@@ -5,6 +5,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-XPU_Nightly-EE4C2C?logo=pytorch)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![中国优化](https://img.shields.io/badge/中国镜像-绿色通道-orange)](https://github.com/Youngyudan/ComfyUI-Intel-Arc-Windows-Installer)
+[![Download ZIP](https://img.shields.io/badge/📦_Download-ZIP-blue)](https://github.com/Youngyudan/ComfyUI-Intel-Arc-Windows-Installer/releases)
 
 **专为国内用户优化的 ComfyUI Intel Arc 一键安装脚本 - 使用国内镜像源，下载飞快！** ⚡
 
